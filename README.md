@@ -17,7 +17,7 @@ generate the missing starter files for you.
 Install from source (PyPI release planned):
 
 ```bash
-git clone https://github.com/Jacky1056/repo-ready.git
+git clone https://github.com/JackRockwellHQ/repo-ready.git
 cd repo-ready
 pip install .
 ```
@@ -134,7 +134,7 @@ Groups commits since a tag/ref (default: latest tag) by
 
 Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 Good first issues are labelled
-[`good first issue`](https://github.com/Jacky1056/repo-ready/labels/good%20first%20issue).
+[`good first issue`](https://github.com/JackRockwellHQ/repo-ready/labels/good%20first%20issue).
 
 ## License
 
