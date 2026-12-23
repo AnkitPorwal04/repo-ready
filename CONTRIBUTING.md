@@ -6,7 +6,7 @@ reports, documentation fixes, new checks, and code.
 ## Getting started
 
 ```bash
-git clone https://github.com/Jacky1056/repo-ready.git
+git clone https://github.com/JackRockwellHQ/repo-ready.git
 cd repo-ready
 ```
 
